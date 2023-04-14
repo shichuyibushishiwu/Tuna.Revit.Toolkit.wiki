@@ -1,3 +1,7 @@
+# Constants
+* [内置类别(BuiltInCategories)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInCategories)
+* [内置参数(BuiltInParameters)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInParameters)
+
 # Revit Api
 * [开始(Home)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki)
 * [用户选择(Selection)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Selection)
@@ -15,6 +19,4 @@
 * [单位转换(UnitConverter)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/UnitConverter)
 * [界面(Ribbon)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Ribbon)
 
-# Constants
-* [内置类别(BuiltInCategories)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInCategories)
-* [内置参数(BuiltInParameters)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInParameters)
+
