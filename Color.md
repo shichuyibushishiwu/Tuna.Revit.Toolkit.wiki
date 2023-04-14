@@ -6,7 +6,7 @@ string color = color.ConvertToHTML();
 ``` C#
 Autodesk.Revit.DB.Color color = color.ConvertToRevitColor();
 ```
-# Color Equality
+## Revit Color Equality
 ``` C#
 color.EqualTo(color);
 ```
