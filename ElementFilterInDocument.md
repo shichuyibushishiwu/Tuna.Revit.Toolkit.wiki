@@ -28,7 +28,7 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(BuiltIn
 ### Input ElementId
 In current package , you can used constants like [BuiltInCategories](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInCategories)
 ``` C#
-Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Constants.BuiltInCategories.Door);
 ```
 ## ByFilter
 ``` C#
