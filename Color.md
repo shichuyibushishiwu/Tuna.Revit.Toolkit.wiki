@@ -1,5 +1,3 @@
-
-# Color Converter
 ## Revit Color To HTML
 ``` C#
 string color = color.ConvertToHTML();
