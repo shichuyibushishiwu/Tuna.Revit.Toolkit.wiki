@@ -21,7 +21,7 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<RoomTag
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(BuiltInCategory.Walls);
 ```
 ### Input ElementId
-In current package , you can used constants class like [BuiltInCategories](BuiltInCategories)
+In current package , you can used constants like [BuiltInCategories](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInCategories)
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
 ```
