@@ -9,12 +9,19 @@ Of course , the method support spatial element and spatial element tag ,such as 
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<Room>();
 ```
+``` C#
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<RoomTag>();
+```
+
+
 
 ## By Category
+### Input BuiltInCategory
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(BuiltInCategory.Walls);
 ```
-
+### Input ElementId
+In current package , you can used constants class like [BuiltInCategories](BuiltInCategories)
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
 ```
