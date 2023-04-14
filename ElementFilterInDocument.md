@@ -4,7 +4,7 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<Wall>()
 ```
 
 ``` C#
-IEnumable<Wall> elements=document.GetElements<Wall>(w=>w.Name=="100");
+IEnumerable<Wall> elements=document.GetElements<Wall>(w=>w.Name=="100");
 ```
 
 Of course , the method support spatial element and spatial element tag ,such as following
