@@ -8,7 +8,7 @@ string color = color.ConvertToHTML();
 ``` C#
 Autodesk.Revit.DB.Color color = color.ConvertToRevitColor();
 ```
-# Color Equal
+# Color Equality
 ``` C#
 color.EqualTo(color);
 ```
