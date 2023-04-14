@@ -2,7 +2,7 @@
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<Wall>();
 ```
-Of course , the method support specit element and speit element tag ,such as follwing
+Of course , the method support spatial element and spatial element tag ,such as following
 * Autodesk.Revit.DB.Architechure.Room
 * Autodesk.Revit.DB.Architechure.RoomTag
 
