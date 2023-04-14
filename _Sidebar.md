@@ -10,5 +10,3 @@
 * [图形(Geometry)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Geometry)
 * [界面(Ribbon)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Ribbon)
 
-# Helper
-string
