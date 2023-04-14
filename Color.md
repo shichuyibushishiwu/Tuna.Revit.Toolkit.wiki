@@ -1,36 +1,14 @@
 
+# Color Converter
+## Revit Color To HTML
 ``` C#
-using Tuna.Revit.Extension
-
-public class Command
-{
-    public void Execute()
-    {
-        color.ConvertToHTML();
-    }
-}
+string color = color.ConvertToHTML();
 ```
-
+## Drawing Color To Revit Color
 ``` C#
-using Tuna.Revit.Extension
-
-public class Command
-{
-    public void Execute()
-    {
-         color.ConverterToRevitColor(color);
-    }
-}
+Autodesk.Revit.DB.Color color = color.ConvertToRevitColor();
 ```
-
+# Color Equal
 ``` C#
-using Tuna.Revit.Extension
-
-public class Command
-{
-    public void Execute()
-    {
-        color.EqualTo(color);
-    }
-}
+color.EqualTo(color);
 ```
