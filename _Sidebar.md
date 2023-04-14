@@ -7,4 +7,6 @@
   - [列表内(InList)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/ElementFilterInList)
 * [材质(Materials)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Materials)
 * [事务(Transaction)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Transaction)
+* [图形(Geometry)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Geometry)
+* [界面(Ribbon)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Ribbon)
 
