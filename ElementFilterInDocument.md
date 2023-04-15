@@ -5,13 +5,13 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(
 
 ``` C#
 //get elements
-IEnumerable<Wall> elements=document.GetElements<Wall>();
+IEnumerable<Wall> walls=document.GetElements<Wall>();
 
 //get element types
-IEnumerable<WallType> elements=document.GetElementTypes<WallType>();
+IEnumerable<WallType> wallTypes=document.GetElementTypes<WallType>();
 
 //add predicate
-IEnumerable<Wall> elements=document.GetElements<Wall>(w=>w.Name=="100");
+IEnumerable<Wall> walls=document.GetElements<Wall>(w=>w.Name=="100");
 ```
 
 Of course , the method support spatial element and spatial element tag ,such as following
