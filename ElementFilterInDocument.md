@@ -1,3 +1,4 @@
+# Get Elements
 ## By Type
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(Wall));
@@ -41,3 +42,7 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Re
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(new ElementClassFilter(typeof(Wall)));
 ```
+
+# Get ElementTypes
+
+
