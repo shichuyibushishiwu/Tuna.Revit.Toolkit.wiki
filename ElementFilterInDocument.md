@@ -1,5 +1,4 @@
-# Get Elements
-## By Type
+## Get Elements By Type
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(Wall));
 ```
@@ -28,7 +27,7 @@ IEnumerable<RoomTag> elements=document.GetElements<RoomTag>();
 
 
 
-## By Category
+## Get Elements By Category
 ### Input BuiltInCategory
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(BuiltInCategory.OST_Walls);
@@ -38,11 +37,11 @@ In current package , you can used constants like [BuiltInCategories](https://git
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
 ```
-## ByFilter
+## Get Elements By Filter
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(new ElementClassFilter(typeof(Wall)));
 ```
 
-# Get ElementTypes
+
 
 
