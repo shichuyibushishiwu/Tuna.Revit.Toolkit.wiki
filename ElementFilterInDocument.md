@@ -1,6 +1,6 @@
 ## By Type
 ``` C#
-Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<Wall>();
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(Wall));
 ```
 
 ``` C#
