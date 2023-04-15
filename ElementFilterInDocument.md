@@ -19,10 +19,10 @@ Of course , the method support spatial element and spatial element tag ,such as 
 * Autodesk.Revit.DB.Mechanical.SpaceTag
 
 ``` C#
-Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<Room>();
+IEnumerable<Room> elements=document.GetElements<Room>();
 ```
 ``` C#
-Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements<RoomTag>();
+IEnumerable<RoomTag> elements=document.GetElements<RoomTag>();
 ```
 
 
