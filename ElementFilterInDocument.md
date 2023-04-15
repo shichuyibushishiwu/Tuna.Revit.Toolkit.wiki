@@ -4,6 +4,8 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(
 ```
 
 ``` C#
+IEnumerable<Wall> elements=document.GetElements<Wall>();
+
 IEnumerable<Wall> elements=document.GetElements<Wall>(w=>w.Name=="100");
 ```
 
