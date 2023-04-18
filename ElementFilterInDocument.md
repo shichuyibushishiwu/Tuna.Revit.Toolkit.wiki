@@ -1,4 +1,4 @@
-## Get Elements By Type
+## By Type
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(Wall));
 ```
@@ -31,7 +31,7 @@ IEnumerable<RoomTag> elements=document.GetElements<RoomTag>();
 
 
 
-## Get Elements By Category
+## By Category
 ### Input BuiltInCategory
 ``` C#
 //get elements
@@ -49,15 +49,15 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Re
 //get element types
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElementTypes(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
 ```
-## Get Elements By Filter
+## By Filter
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(new ElementClassFilter(typeof(Wall)));
 ```
-## Get Elements By FamilySymbol
+## By FamilySymbol
 
-## Get Elements By Level
+## By Level
 
-## Get Elements By StructuralMaterial
+## By StructuralMaterial
 
 
 
