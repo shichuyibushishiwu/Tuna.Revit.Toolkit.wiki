@@ -1,10 +1,12 @@
-## By Type
-``` C#
-Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(Wall));
-```
+# 文档内的查询
+> 使用文档内的查询，可以查询输入的文档内的所有相关的图元，扩展包提供多种 **_快速查询_** 的方式，分别如下：
+## 按类型查询（By Type）
 
 ``` C#
 //get elements
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(typeof(Wall));
+
+//generic type to get elements
 IEnumerable<Wall> walls=document.GetElements<Wall>();
 
 //get element types
@@ -14,7 +16,7 @@ IEnumerable<WallType> wallTypes=document.GetElementTypes<WallType>();
 IEnumerable<Wall> walls=document.GetElements<Wall>(w=>w.Name=="100");
 ```
 
-Of course , the method support spatial element and spatial element tag ,such as following
+> Tip: 为了方便使用，扩展包在按类型查询的时候，支持了部分 **_慢速查询_** 的类型，具体类型如下:
 * Autodesk.Revit.DB.Architecture.Room
 * Autodesk.Revit.DB.Architecture.RoomTag
 * Autodesk.Revit.DB.Area
@@ -23,16 +25,17 @@ Of course , the method support spatial element and spatial element tag ,such as 
 * Autodesk.Revit.DB.Mechanical.SpaceTag
 
 ``` C#
+//Of course , the method support spatial element and spatial element tag ,such as following
 IEnumerable<Room> elements=document.GetElements<Room>();
-```
-``` C#
+
 IEnumerable<RoomTag> elements=document.GetElements<RoomTag>();
 ```
 
 
 
-## By Category
-### Input BuiltInCategory
+## 按类别查询(By Category)
+> 按类别查询有两种方式：
+### 方式一：传入内置的类别（Input BuiltInCategory）
 ``` C#
 //get elements
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(BuiltInCategory.OST_Walls);
@@ -40,7 +43,7 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(BuiltIn
 //get elementTypes
 Autodesk.Revit.DB.FilteredElementCollector elementTypes=document.GetElementTypes(BuiltInCategory.OST_Walls);
 ```
-### Input ElementId
+### 方式二：传入类别元素的Id（Input ElementId）
 In current package , you can used constants like [BuiltInCategories](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/BuiltInCategories)
 ``` C#
 //get elements
@@ -49,15 +52,18 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Re
 //get element types
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElementTypes(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
 ```
-## By Filter
-``` C#
-Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(new ElementClassFilter(typeof(Wall)));
-```
+
 ## By FamilySymbol
 
 ## By Level
 
 ## By StructuralMaterial
+
+## By Filter
+> 如果扩展包提供的过滤方式不能满足需求，您还可以自己实例化过滤器进行过滤
+``` C#
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(new ElementClassFilter(typeof(Wall)));
+```
 
 
 
