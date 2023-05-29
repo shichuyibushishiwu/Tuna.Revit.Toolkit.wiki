@@ -59,10 +59,16 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElementTypes(Tun
 
 ## By StructuralMaterial
 
-## 按模型行为的材质过滤族（By Structural Material Type）
+## 按模型行为的材质（By Structural Material Type）
+### 过滤族
 > 根据结构族参数 <b>「用于模型行为的材质」</b> 过滤出文档中的结构族对象
 ``` C#
 IEnumberable<FamilySymbol> familySymbols=document.GetStructualFamilies(StructuralMaterialType.Wood);
+```
+### 过滤结构图元
+> 根据结构墙体实例参数 <b>「结构用途」</b> 过滤出文档中的结构墙体图元对象
+``` C#
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(StructuralMaterialType.Wood);
 ```
 
 ## 按族Id过滤族类型（By Family ElementId）
