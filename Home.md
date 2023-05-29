@@ -26,7 +26,7 @@ Welcome to the Tuna.Revit.Extensions wiki! This is a extension package for revit
 * [图形(Geometry)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Geometry)
 * [单位转换(UnitConverter)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/UnitConverter)
 * [界面(Ribbon)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Ribbon)
-
+* [用户选择过滤(SelectionFilter)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/SelectionFilter)
 ## Revit Api Service
 
 
