@@ -53,13 +53,13 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(Tuna.Re
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElementTypes(Tuna.Revit.Extension.Constants.BuiltInCategories.Door);
 ```
 
-## By FamilySymbol
+## 按族类型（By FamilySymbol）
 > 根据族类型过滤出文档中的族实例对象
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(familySymbol);
 ```
 
-## By Level
+## 按标高（By Level）
 > 根据标高过滤出文档中约束为当前标高的对象
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(level);
