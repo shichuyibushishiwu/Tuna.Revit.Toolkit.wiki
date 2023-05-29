@@ -1,12 +1,23 @@
 # 默认选择过滤器（Default Selection Filter）
 > 使用该选择过滤器可以按自定义条件进行选取时的过滤，具体使用代码范例如下：
 ``` C#
-DefaultSelectionFilter filter=DefaultSelectionFilter(Func<Element, bool> predicate = null)
-var result=selection.pickobject(type,)
+Selection selection=uiDocument.Selection;
+//选取时仅选取名字中含1的构件
+DefaultSelectionFilter filter=DefaultSelectionFilter(x=>x.Name.Contains("1"));
+var result=.PickObject(ObjectType.Element, new ElementSelectionFilter<Wall>());
 ```
 
 # 图元类选择过滤器（Element Selection Filter）
 >  功能：可指定构件类及自定义条件，进行选择过滤，且该类预设有构件楼层过滤：
+``` C#
+Selection selection=uiDocument.Selection;
+//定义选取构件的楼层
+IEnumerable<ElementId> levelIds = new List<ElementId>(){ firstFloorLevel };
+//选择时仅选取楼层在首层且名字中含“1”的墙体
+ElementSelectionFilter wallFilter=new ElementSelectionFilter<Wall>(levelIds,x=>x.Name.Contains("1"));
+var result=.PickObject(ObjectType.Element, wallFilter);
+```
+
 
 
 # 几何选择过滤器（Geometry Selection Filter）
