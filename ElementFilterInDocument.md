@@ -54,10 +54,16 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElementTypes(Tun
 ```
 
 ## By FamilySymbol
+> 根据族类型过滤出文档中的族实例对象
+``` C#
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(familySymbol);
+```
 
 ## By Level
-
-## By StructuralMaterial
+> 根据标高过滤出文档中约束为当前标高的对象
+``` C#
+Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(level);
+```
 
 ## 按模型行为的材质（By Structural Material Type）
 ### 过滤族
@@ -66,7 +72,7 @@ Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElementTypes(Tun
 IEnumberable<FamilySymbol> familySymbols=document.GetStructualFamilies(StructuralMaterialType.Wood);
 ```
 ### 过滤结构图元
-> 根据结构墙体实例参数 <b>「结构用途」</b> 过滤出文档中的结构墙体图元对象
+> 根据结构族参数 <b>「用于模型行为的材质」</b> 过滤出文档中的结构图元对象
 ``` C#
 Autodesk.Revit.DB.FilteredElementCollector elements=document.GetElements(StructuralMaterialType.Wood);
 ```
