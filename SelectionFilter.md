@@ -4,7 +4,7 @@
 Selection selection=uiDocument.Selection;
 //选取时仅选取名字中含“1”的构件
 DefaultSelectionFilter defaultFilter=DefaultSelectionFilter(x=>x.Name.Contains("1"));
-var result=.PickObject(ObjectType.Element, defaultFilter);
+var result=selection.PickObject(ObjectType.Element, defaultFilter);
 ```
 
 # 图元类选择过滤器（Element Selection Filter）
@@ -19,7 +19,7 @@ ElementSelectionFilter wallFilter=new ElementSelectionFilter<Wall>();
 ElementSelectionFilter wallFilter=new ElementSelectionFilter<Wall>(x=>x.Name.Contains("1"));
 //选择时仅选取楼层在首层且名字中含“1”的墙体
 ElementSelectionFilter wallFilter=new ElementSelectionFilter<Wall>(levelIds,x=>x.Name.Contains("1"));
-var result=.PickObject(ObjectType.Element, wallFilter);
+var result=selection.PickObject(ObjectType.Element, wallFilter);
 ```
 
 
@@ -30,7 +30,7 @@ var result=.PickObject(ObjectType.Element, wallFilter);
 Selection selection=uiDocument.Selection;
 //选择时仅选取指定ID为“835698”的墙体中的平面
 GeometrySelectionFilterwallFilter wallPlanarFacesFilter=new GeometrySelectionFilter<PlanarFace>(doc,BuiltInCategory.OST_Walls,new List<ElementId>() { new ElementId(835698) });
-var result=.PickObject(ObjectType.Face, wallPlanarFacesFilter);
+var result=selection.PickObject(ObjectType.Face, wallPlanarFacesFilter);
 ```
 
 
@@ -40,7 +40,7 @@ var result=.PickObject(ObjectType.Face, wallPlanarFacesFilter);
 Selection selection=uiDocument.Selection;
 //选择时仅选取链接文件中的面
 GeometrySelectionFilterwallFilter=new RevitLinkGeometryFilter<Face>()；
-var result=.PickObject(ObjectType.LinkedElement, wallFilter);
+var result=selection.PickObject(ObjectType.LinkedElement, wallFilter);
 ```
 
 # 链接文件几何选择过滤器（RevitLink Geometry Filter）
