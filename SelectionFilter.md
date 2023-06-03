@@ -35,13 +35,18 @@ var result=selection.PickObject(ObjectType.Face, wallPlanarFacesFilter);
 
 
 # 链接文件图元选择过滤器（RevitLink Element Filter）
-> 功能：可限制仅在指定的链接模型中进行选取几何图形，并可指定几何图形类别：
+> 功能：可限制仅在指定的链接模型中进行选取，并可指定构件类别：
 ``` C#
 Selection selection=uiDocument.Selection;
-//选择时仅选取链接文件中的面
-GeometrySelectionFilterwallFilter=new RevitLinkGeometryFilter<Face>()；
-var result=selection.PickObject(ObjectType.LinkedElement, wallFilter);
+//选择时仅选取链接文件中的墙体
+RevitLinkElementFilter linkWallFilter=new RevitLinkElementFilter<Wall>()；
+var result=selection.PickObject(ObjectType.LinkedElement, linkWallFilter);
 ```
 
 # 链接文件几何选择过滤器（RevitLink Geometry Filter）
 > 功能：在链接模型中选取可指定几何类型、指定自定义条件及指定几何图元参照的构件：
+``` C#
+Selection selection=uiDocument.Selection;
+//选择时仅选取链接文件中的面
+RevitLinkGeometryFilter linkFaceFilter=new RevitLinkGeometryFilter<Face>()；
+var result=selection.PickObject(ObjectType.LinkedElement, linkFaceFilter);
