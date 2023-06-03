@@ -35,7 +35,7 @@ var result=selection.PickObject(ObjectType.Face, wallPlanarFacesFilter);
 
 
 # 链接文件图元选择过滤器（RevitLink Element Filter）
-> 功能：可限制仅在指定的链接模型中进行选取，并可指定选取满足自定义条件的构件：
+> 功能：可限制仅在指定的链接模型中进行选取几何图形，并可指定几何图形类别：
 ``` C#
 Selection selection=uiDocument.Selection;
 //选择时仅选取链接文件中的面
