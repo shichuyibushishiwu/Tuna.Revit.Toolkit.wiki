@@ -13,7 +13,6 @@ Parameter parameter=GetParameter(this Element element, parameterId);
 IDictionary<ElementType, int> countResult=GetElementTypeInstancesCount<T>(this IEnumerable<ElementType> types);
 ```
 
-```
 ## 获取实例类型（Has Instances）
 > 筛选出在项目中存在有实例的元素类型：
 ``` C#
