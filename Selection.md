@@ -1,5 +1,5 @@
 # Select Object
-> 选取获取单个图元
+> 选取获取单个图元,此处返回自定义选择结果 SectionResult<T>
 ``` C#
 SelectionResult<Reference> result=uiDocument.SelectObject(Autodesk.Revit.UI.Selection.ObjectType.Element);
 if(result.Successed)
