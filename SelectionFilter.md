@@ -9,7 +9,7 @@ DefaultSelectionFilter defaultFilter=DefaultSelectionFilter(x=>x.Name.Contains("
 var result=selection.PickObject(ObjectType.Element, defaultFilter);
 ```
 
-## 图元类选择过滤器（Element Selection Filter）
+## 图元选择过滤器（Element Selection Filter）
 >  功能：可指定构件类及自定义条件，进行选择过滤，且该类预设有构件楼层过滤：
 ``` C#
 Selection selection=uiDocument.Selection;
