@@ -1,5 +1,6 @@
 # Select Object
 > 选取获取单个图元,此处返回自定义选择结果 SectionResult<T>；
+
 > 当用户取消选择时（按下ESC），此方法会拦截错误，返回SectionResult，且其Value属性结果为空，且Succeeded属性结果为false；
 ``` C#
 //Prompts the user to select one object , if the user cancels the operation (for example, through ESC), the method will return null. 
