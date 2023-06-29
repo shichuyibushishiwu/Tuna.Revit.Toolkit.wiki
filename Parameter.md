@@ -1,4 +1,5 @@
-> 关于本篇章的介绍
+# 图元参数
+> 扩展库封装对参数的一系列操纵
 ## 通过Id获取参数(Get parameter by parameter element id )
 ``` C#
 Parameter parameter = element.GetParameter(new ElementId(-122344));
@@ -9,13 +10,13 @@ Parameter parameter = element.GetParameter(new ElementId(-122344));
 Parameter parameter = element.GetParameter(Constants.BuiltInParameters.View.Name);
 
 ```
-## Get parameter value
+## 获取参数的值(Get parameter value)
 ``` C#
 int value= element.GetParameterValue<int>("Width");
 
 ```
 
-## Set Parameter Value
+## 设置参数的值(Set Parameter Value)
 ``` C#
 element.SetParameterValue<int>("Width",10);
 
