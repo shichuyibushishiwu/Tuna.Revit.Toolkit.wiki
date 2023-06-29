@@ -1,3 +1,5 @@
+# 外观颜色（Appearance）
+
 ## 外观颜色（GetAppearanceColor）
 >获取材质的外观颜色
 ``` C#
