@@ -1,5 +1,5 @@
-# 图元参数
-> 扩展库封装对参数的一系列操纵
+# 参数
+> 扩展库封装对参数的一系列操作
 ## 通过Id获取参数(Get parameter by parameter element id )
 ``` C#
 Parameter parameter = element.GetParameter(new ElementId(-122344));
