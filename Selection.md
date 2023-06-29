@@ -1,5 +1,5 @@
 # Select Object
-> 选取获取单个图元,此处返回自定义选择结果 SectionResult<T>
+> 选取获取单个图元,此处返回自定义选择结果 SectionResult<T>，当用户取消选择时（按下ESC），此方法返回结果为空
 ``` C#
 //Prompts the user to select one object , if the user cancels the operation (for example, through ESC), the method will return null. 
 SelectionResult<Reference> result=uiDocument.SelectObject(Autodesk.Revit.UI.Selection.ObjectType.Element);
