@@ -7,6 +7,7 @@ string color = color.ConvertToHTML();
 ## 系统颜色转Revit颜色（Drawing Color To Revit Color）
 >将系统颜色类转换为Revit的颜色类
 ``` C#
+// System drawing color convet to revit color;
 Autodesk.Revit.DB.Color color = color.ConvertToRevitColor();
 ```
 ## Revit颜色比较（Revit Color Equality）
