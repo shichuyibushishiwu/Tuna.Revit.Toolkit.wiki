@@ -6,7 +6,6 @@
 
 >Creates geometry of transient (temporary) element for application display which will not be saved with the model.
 ```C#
-//
 //展示一个临时显示的点
 document.TransientDisplay(Point.Create(new XYZ(10,10,10)));
 //展示一根临时显示的线，并通过Id指定线样式
