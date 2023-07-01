@@ -3,7 +3,9 @@
 ## 点的方法
 
 ## 临时图元(Transient Element)
+> 用于临时展示想要看到的图元
 ```C#
+//展示一个临时显示的点
 document.TransientDisplay(Point.Create(new XYZ(10,10,10)));
 
 ```
