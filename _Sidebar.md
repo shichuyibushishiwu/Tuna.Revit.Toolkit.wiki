@@ -17,7 +17,7 @@
   - [颜色(Color)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Color)
   - [外观(Appearance)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Appearance)
 * [事务(Transaction)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Transaction)
-* [临时图元(Transient Element)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Geometry)
+* [临时图元(Transient Element)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Transient-Element)
 * [单位转换(UnitConverter)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/UnitConverter)
 * [界面(Ribbon)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/Ribbon)
 * [用户选择过滤(SelectionFilter)](https://github.com/shichuyibushishiwu/Tuna.Revit.Extensions/wiki/SelectionFilter)
